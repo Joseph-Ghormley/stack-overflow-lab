@@ -1,0 +1,18 @@
+# Compiled binaries
+buffer
+stack2
+stack3
+genbadfile
+
+# Generated crafted input (regenerate with `make badfile`)
+badfile
+
+# Core dumps from intentional crashes
+core
+core.*
+
+# Editor / OS cruft
+*.o
+*.out
+*~
+.DS_Store
